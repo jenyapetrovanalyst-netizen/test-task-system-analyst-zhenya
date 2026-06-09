@@ -1,0 +1,54 @@
+flowchart TB
+  subgraph client [Клиент]
+    App[Mobile App]
+  end
+
+  subgraph edge [Edge]
+    BFF[API Gateway / BFF]
+  end
+
+  subgraph domain [Доменные микросервисы]
+    Cart[Cart Service]
+    Order[Order Service]
+    Mkt[Marketing Service]
+  end
+
+  subgraph infra [Инфраструктура событий]
+    Kafka[(Event Bus / Kafka)]
+    Sched[Scheduler]
+  end
+
+  subgraph notification [Push-контур]
+    NS[Notification Service]
+    Prefs[Preferences Service]
+    Tpl[Template Service]
+    DevReg[Device Registry]
+    PG[Push Gateway]
+  end
+
+  subgraph external [Внешние провайдеры]
+    FCM[FCM Android]
+    APNs[APNs iOS]
+  end
+
+  App -->|POST device token, prefs| BFF
+  BFF --> DevReg
+  BFF --> Prefs
+
+  Cart -->|CartUpdated, CartAbandoned| Kafka
+  Order -->|OrderCancelled, OrderStatusChanged| Kafka
+  Mkt -->|MarketingCampaign| Kafka
+  Cart --> Sched
+  Sched -->|check abandoned| Cart
+
+  Kafka --> NS
+  NS --> Prefs
+  NS --> Tpl
+  NS --> DevReg
+  NS --> PG
+  PG --> FCM
+  PG --> APNs
+  FCM --> App
+  APNs --> App
+
+  App -.->|deep link| App

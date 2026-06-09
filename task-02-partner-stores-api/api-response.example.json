@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "requestId": "req_9c4e1a7b-2f08-4d6a-b3e1-8a2c5d7f9012",
+    "generatedAt": "2026-06-05T12:41:00+03:00",
+    "locale": "ru-RU"
+  },
+  "deliveryAddress": {
+    "id": "addr_7f3a2b1c",
+    "formatted": "Москва, ул. Примерная, д. 10, кв. 25",
+    "shortFormatted": "ул. Примерная, д. 10"
+  },
+  "data": [
+    {
+      "storeId": "partner_metro",
+      "name": "METRO",
+      "logoUrl": "https://cdn.petrushka-zelenaya.ru/partners/metro/logo.png",
+      "deliveryInfo": {
+        "type": "scheduled",
+        "text": "Ближайшая доставка сегодня 21:00–23:00",
+        "highlightedPart": null
+      },
+      "externalUrl": "https://online.metro-cc.ru/?utm_source=petrushka_app&utm_medium=partner_list"
+    },
+    {
+      "storeId": "partner_auchan",
+      "name": "Ашан",
+      "logoUrl": "https://cdn.petrushka-zelenaya.ru/partners/auchan/logo.png",
+      "deliveryInfo": {
+        "type": "scheduled",
+        "text": "Ближайшая доставка сегодня 18:00–20:00",
+        "highlightedPart": null
+      },
+      "externalUrl": "https://www.auchan.ru/delivery/?ref=petrushka_app"
+    },
+    {
+      "storeId": "partner_vkusvill",
+      "name": "ВкусВилл",
+      "logoUrl": "https://cdn.petrushka-zelenaya.ru/partners/vkusvill/logo.png",
+      "deliveryInfo": {
+        "type": "express",
+        "text": "Быстрая доставка от 20 до 60 минут",
+        "highlightedPart": "от 20 до 60 минут"
+      },
+      "externalUrl": "https://vkusvill.ru/mobile/?partner=petrushka"
+    },
+    {
+      "storeId": "partner_victoria",
+      "name": "ВИКТОРИЯ",
+      "logoUrl": "https://cdn.petrushka-zelenaya.ru/partners/victoria/logo.png",
+      "deliveryInfo": {
+        "type": "scheduled",
+        "text": "Ближайшая доставка сегодня 17:00–19:00",
+        "highlightedPart": null
+      },
+      "externalUrl": "https://victoria-group.ru/shop?utm_source=petrushka"
+    }
+  ]
+}
